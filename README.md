@@ -24,7 +24,3 @@ python3 -m http.server 8080   # y abrir http://localhost:8080
 2. Subir el contenido de esta carpeta a la rama `main`.
 3. Settings → Pages → Source: "Deploy from a branch", `main` / root.
 4. Queda en https://santi-st.github.io/
-
-## Antes de publicar
-
-Buscar `TODO` y `class="todo"` en `index.html`: son los datos a completar (ver `PENDIENTES.md`).
