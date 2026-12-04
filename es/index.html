@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santiago Miró · Senior Full Stack Developer</title>
+  <meta name="description" content="Santiago Miró, Senior Full Stack Developer en Buenos Aires. Python, Django, FastAPI, React, TypeScript y Docker. Disponible para nuevas oportunidades.">
+  <meta name="author" content="Santiago Miró">
+  <meta name="theme-color" content="#0b0f14">
+
+  <!-- Open Graph / redes. TODO: reemplazar la URL cuando definamos el dominio final. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Santiago Miró · Senior Full Stack Developer">
+  <meta property="og:description" content="Python, Django, FastAPI, React, TypeScript y Docker. Disponible para nuevas oportunidades.">
+  <meta property="og:image" content="https://santi-st.github.io/assets/img/og-image.png">
+  <meta property="og:url" content="https://santi-st.github.io/es/">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="alternate" hreflang="en" href="https://santi-st.github.io/">
+  <link rel="alternate" hreflang="es" href="https://santi-st.github.io/es/">
+  <link rel="alternate" hreflang="x-default" href="https://santi-st.github.io/">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <!-- Aplica el tema guardado antes de pintar, para evitar el parpadeo claro/oscuro. -->
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Principal">
+      <a class="brand" href="#top" aria-label="Inicio">
+        <span class="brand-prompt">~/</span>santiago<span class="brand-cursor" aria-hidden="true">_</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#sobre-mi">sobre-mí</a></li>
+        <li><a href="#busqueda">búsqueda</a></li>
+        <li><a href="#experiencia">experiencia</a></li>
+        <li><a href="#proyectos">proyectos</a></li>
+        <li><a href="#stack">stack</a></li>
+        <li><a href="#contacto">contacto</a></li>
+        <li class="lang-switch" aria-label="Idioma">
+          <a href="../" lang="en" hreflang="en" title="View in English">EN</a><a href="./" lang="es" aria-current="true">ES</a>
+        </li>
+        <li>
+          <button class="theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero container" id="top">
+      <div class="hero-text">
+        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponible para nuevas oportunidades</p>
+        <h1>Hola, soy <span class="accent">Santiago Miró</span>.</h1>
+        <p class="hero-role">Senior Full Stack Developer</p>
+        <p class="hero-lead">
+          Más de 6 años construyendo plataformas B2B de punta a punta: APIs en <strong>Python, Django y GraphQL</strong>,
+          interfaces en <strong>React y TypeScript</strong>, desplegadas con <strong>Docker</strong> en GCP/GKE.
+          Me gusta el código en capas, los tests que dan confianza y los entornos que levantan con un solo <code>docker compose up</code>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contacto">Hablemos</a>
+          <a class="btn btn-ghost" href="../assets/cv/santiago-miro-cv-en.pdf" download="CV-Santiago-Miro.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            Descargar CV (EN)
+          </a>
+        </div>
+        <ul class="social">
+          <li><a href="https://github.com/santi-st" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/santiago-miro" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a></li>
+          <li><a href="mailto:santiago_luism@hotmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a></li>
+        </ul>
+      </div>
+
+      <!-- Terminal decorativa. El texto se "tipea" con JS; sin JS se ve completo. -->
+      <div class="terminal" aria-label="Resumen en formato terminal">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">santiago@buenos-aires: ~</span>
+        </div>
+        <pre class="terminal-body"><code id="terminal-code"><span class="t-prompt">$</span> whoami
+<span class="t-out">santiago-miro · senior full stack developer</span>
+<span class="t-prompt">$</span> cat stack.json
+<span class="t-out">{
+  <span class="t-key">"backend"</span>:  [<span class="t-str">"Python"</span>, <span class="t-str">"Django"</span>, <span class="t-str">"GraphQL"</span>, <span class="t-str">"FastAPI"</span>],
+  <span class="t-key">"frontend"</span>: [<span class="t-str">"React"</span>, <span class="t-str">"Next.js"</span>, <span class="t-str">"TypeScript"</span>],
+  <span class="t-key">"infra"</span>:    [<span class="t-str">"Docker"</span>, <span class="t-str">"GCP/GKE"</span>, <span class="t-str">"PostgreSQL"</span>]
+}</span>
+<span class="t-prompt">$</span> git status
+<span class="t-out">On branch <span class="t-key">open-to-work</span>
+nothing to commit, ready for the next challenge</span>
+<span class="t-prompt">$</span> <span class="t-caret">▋</span></code></pre>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="section container" id="sobre-mi">
+      <h2 class="section-title"><span class="file">01</span> sobre_mí<span class="ext">.md</span></h2>
+      <div class="about-grid">
+        <figure class="avatar">
+          <img src="../assets/img/santiago.jpg" alt="Foto de Santiago Miró" width="320" height="320">
+        </figure>
+        <div class="about-text">
+          <p>
+            Soy desarrollador Full Stack en <strong>Buenos Aires</strong>, con más de seis años de experiencia
+            construyendo plataformas B2B completas: modelo de datos, APIs (<strong>Python, Django, DRF, GraphQL</strong>)
+            e interfaces (<strong>React, Next.js, TypeScript</strong>), sobre PostgreSQL, Docker y GCP/GKE.
+          </p>
+          <p>
+            Pasé más de cinco años en <strong>Magoya</strong>, una software factory, trabajando para clientes de agronegocios
+            y mercado de granos en Argentina, Brasil y Europa. Me hago cargo de módulos enteros (flujos de aprobación,
+            máquinas de estado, integraciones, exportaciones de datos), propongo soluciones a los clientes y hago code review
+            todos los días. También integré un <strong>LLM con function calling</strong> para generar cotizaciones a partir
+            de lenguaje natural, y trabajo con Claude Code, Cursor y Copilot usando SDD y TDD.
+          </p>
+          <p>
+            Antes de programar trabajé 11 años en planificación de medios: me quedó el foco en el negocio y la facilidad
+            para hablar con gente no técnica. Hoy estoy profundizando en <strong>FastAPI</strong> y <strong>Node.js</strong>
+            con un proyecto propio (más abajo, en <a href="#proyectos">proyectos</a>).
+          </p>
+          <ul class="facts">
+            <li><span class="fact-k">ubicación</span><span class="fact-v">Buenos Aires, AR (GMT-3)</span></li>
+            <li><span class="fact-k">experiencia</span><span class="fact-v">6+ años como developer</span></li>
+            <li><span class="fact-k">idiomas</span><span class="fact-v">Español (nativo) · Inglés (B2, profesional)</span></li>
+            <li><span class="fact-k">ciudadanía</span><span class="fact-v">Argentina e italiana</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BÚSQUEDA LABORAL ============ -->
+    <section class="section container" id="busqueda">
+      <h2 class="section-title"><span class="file">02</span> búsqueda<span class="ext">.yaml</span></h2>
+      <p class="section-lead">Qué estoy buscando, para que sea fácil saber si encajamos.</p>
+      <div class="cards-3">
+        <article class="card">
+          <h3><span class="card-icon">⌘</span> Rol</h3>
+          <p>Senior Full Stack o Senior Backend, con foco en Python (Django o FastAPI), React/TypeScript y apertura a Node.js.</p>
+        </article>
+        <article class="card">
+          <h3><span class="card-icon">◎</span> Modalidad</h3>
+          <p>Remoto o híbrido en Buenos Aires. Abierto a empresas locales e internacionales.</p>
+        </article>
+        <article class="card">
+          <h3><span class="card-icon">✦</span> Lo que valoro</h3>
+          <p>Equipos que cuidan la calidad del código, revisan en serio y discuten las decisiones de arquitectura.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="section container" id="experiencia">
+      <h2 class="section-title"><span class="file">03</span> experiencia<span class="ext">.log</span></h2>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-meta"><span class="date">may 2021 — nov 2026</span></div>
+          <div class="timeline-body">
+            <h3>Senior Full Stack Developer · Magoya</h3>
+            <p class="role-desc">Software factory. Developer embebido en varios productos de clientes y en un SaaS propio.</p>
+            <ul>
+              <li><strong>Plataformas B2B:</strong> desarrollador full stack principal de una plataforma de cotización, pedidos y garantías para una empresa global de agricultura de precisión, en tres regiones con reglas propias (impuestos de Brasil, multimoneda, campos de la UE), y de una plataforma de trazabilidad para una bolsa de granos.</li>
+              <li><strong>Integración con LLM:</strong> módulo de cotización en lenguaje natural, un chat conectado a un LLM en GCP que usa function calling para armar cotizaciones.</li>
+              <li><strong>Data lake:</strong> propuse y construí, junto al equipo de datos del cliente, APIs GraphQL de exportación autenticadas para las tres plataformas regionales. El equipo pasó a tener una única fuente de datos de ventas.</li>
+              <li><strong>Procesos asíncronos:</strong> Celery + Redis + celery-beat y RQ para reintentos, procesos batch y recordatorios programados, incluida la revalidación contra un servicio SOAP de la autoridad fiscal.</li>
+              <li><strong>Flujos de negocio e integraciones:</strong> máquinas de estado y circuitos de aprobación, Okta SSO con Azure, importación y exportación masiva, generación de PDF.</li>
+              <li><strong>Práctica de ingeniería:</strong> 490+ pull requests abiertos (470+ mergeados) y 440+ revisados en 5 productos. Introduje agent skills y convenciones AGENTS.md en el repo principal del cliente.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>Django</li><li>GraphQL</li><li>React</li><li>Next.js</li><li>Celery</li><li>GKE</li><li>Argo CD</li></ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-meta"><span class="date">sep 2020 — abr 2021</span></div>
+          <div class="timeline-body">
+            <h3>Python Developer · Corteva Agriscience</h3>
+            <ul>
+              <li>Nuevas funcionalidades de backend y APIs REST con Django REST Framework.</li>
+              <li>Diseño y consultas sobre PostgreSQL, con tests unitarios de los servicios que desarrollé.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>DRF</li><li>PostgreSQL</li></ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-meta"><span class="date">2008 — 2019</span></div>
+          <div class="timeline-body">
+            <h3>Planificación de medios · Forward Media y Mindshare</h3>
+            <p class="role-desc">De control de medios a planner y luego coordinador: análisis de audiencias, planes de campaña, presupuestos y equipos del lado del cliente.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section container" id="proyectos">
+      <h2 class="section-title"><span class="file">04</span> proyectos<span class="ext">/</span></h2>
+
+      <article class="project-featured">
+        <div class="project-head">
+          <p class="eyebrow">Proyecto destacado · en desarrollo</p>
+          <h3>Job Tracker</h3>
+          <p>
+            Un tracker de búsqueda laboral que uso mientras busco trabajo. Lo armé para practicar en serio
+            <strong>FastAPI</strong> y <strong>Node.js</strong> con la misma vara que aplico en Django:
+            arquitectura en capas, tests y decisiones documentadas.
+          </p>
+          <ul class="stats">
+            <li><strong>3</strong><span>servicios + Postgres</span></li>
+            <li><strong>250+</strong><span>tests en la API</span></li>
+            <li><strong>4</strong><span>ADRs</span></li>
+            <li><strong>1</strong><span><code>docker compose up</code></span></li>
+          </ul>
+          <ul class="tags"><li>FastAPI</li><li>SQLAlchemy async</li><li>Alembic</li><li>JWT</li><li>Node.js</li><li>Express</li><li>TypeScript</li><li>zod</li><li>pytest</li><li>Vitest</li><li>Docker Compose</li></ul>
+          <div class="project-links">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/santi-st/job-tracker" target="_blank" rel="noopener">Ver código en GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- Diagrama de arquitectura (SVG inline, usa los colores del tema) -->
+        <figure class="diagram">
+          <svg viewBox="0 0 520 312" role="img" aria-labelledby="arch-title arch-desc">
+            <title id="arch-title">Arquitectura de Job Tracker</title>
+            <desc id="arch-desc">El cliente llama a la API FastAPI, que guarda en PostgreSQL y notifica al servicio Node por HTTP. Un worker revisa la base cada 15 minutos y envía recordatorios de entrevistas al notifier.</desc>
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0L10 5L0 10z" class="d-arrowhead"/>
+              </marker>
+            </defs>
+            <!-- nodos -->
+            <g class="d-node"><rect x="10" y="20" width="120" height="56" rx="10"/><text x="70" y="44">cliente</text><text x="70" y="62" class="d-sub">HTTP + JWT</text></g>
+            <g class="d-node d-py"><rect x="200" y="20" width="140" height="56" rx="10"/><text x="270" y="44">api</text><text x="270" y="62" class="d-sub">FastAPI · Python</text></g>
+            <g class="d-node d-db"><rect x="200" y="210" width="140" height="56" rx="10"/><text x="270" y="234">postgres</text><text x="270" y="252" class="d-sub">SQLAlchemy + Alembic</text></g>
+            <g class="d-node d-py"><rect x="10" y="210" width="120" height="56" rx="10"/><text x="70" y="234">worker</text><text x="70" y="252" class="d-sub">polling 15 min</text></g>
+            <g class="d-node d-js"><rect x="390" y="115" width="120" height="56" rx="10"/><text x="450" y="139">notifier</text><text x="450" y="157" class="d-sub">Express · TS</text></g>
+            <!-- flechas -->
+            <path class="d-edge" d="M130 48H196" marker-end="url(#arrow)"/>
+            <path class="d-edge" d="M270 76V206" marker-end="url(#arrow)"/>
+            <path class="d-edge" d="M340 48C380 48 450 60 450 111" marker-end="url(#arrow)"/>
+            <path class="d-edge" d="M134 238H196" marker-end="url(#arrow)" />
+            <path class="d-edge" d="M70 266V292H450V175" marker-end="url(#arrow)"/>
+            <text x="400" y="36" class="d-label">POST /notify</text>
+            <text x="310" y="146" class="d-label">lee / escribe</text>
+            <text x="164" y="230" class="d-label">consulta</text>
+            <text x="360" y="306" class="d-label">recordatorio · POST /notify</text>
+          </svg>
+          <figcaption>Comunicación directa por HTTP, sin broker: la decisión y cuándo cambiarla están en el ADR&nbsp;0001.</figcaption>
+        </figure>
+
+        <div class="highlights">
+          <div>
+            <h4>Capas en serio</h4>
+            <p>Routers sin lógica, servicios que no conocen SQL ni HTTP, repositorios y puertos para las integraciones externas.</p>
+          </div>
+          <div>
+            <h4>Commit explícito</h4>
+            <p>Cada caso de uso hace un único commit, y los eventos se publican después, para no notificar cambios que terminan en rollback.</p>
+          </div>
+          <div>
+            <h4>Recordatorios "al menos una vez"</h4>
+            <p>Un worker usa la propia tabla como cola: nada se pierde si un proceso se reinicia, sin sumar infraestructura.</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="cards-2 more-projects">
+        <article class="card">
+          <h3>Cotizador con lenguaje natural</h3>
+          <p>En una plataforma B2B de cotización: un chat conectado a un LLM en GCP que, con function calling, traduce pedidos en texto libre a cotizaciones reales del sistema. Proyecto de cliente, sin código público.</p>
+          <ul class="tags"><li>LLM</li><li>Function calling</li><li>GCP</li><li>Django</li></ul>
+        </article>
+        <article class="card">
+          <h3>Esta web</h3>
+          <p>HTML, CSS y JavaScript sin frameworks, publicada con GitHub Pages. Tema claro/oscuro y accesible por teclado.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section container" id="stack">
+      <h2 class="section-title"><span class="file">05</span> stack<span class="ext">.toml</span></h2>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h3>[backend]</h3>
+          <ul class="chips"><li class="strong">Python</li><li class="strong">Django</li><li class="strong">DRF</li><li class="strong">GraphQL</li><li class="strong">REST</li><li>FastAPI</li><li>SOAP</li><li>Okta SSO</li><li>Node.js</li><li>Express</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>[frontend]</h3>
+          <ul class="chips"><li class="strong">React</li><li class="strong">Next.js</li><li class="strong">TypeScript</li><li>Apollo Client</li><li>TanStack Query</li><li>Material UI</li><li>i18n</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>[datos_y_async]</h3>
+          <ul class="chips"><li class="strong">PostgreSQL</li><li class="strong">Celery</li><li class="strong">Redis</li><li>celery-beat</li><li>RQ</li><li>BigQuery</li><li>SQLAlchemy</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>[cloud_y_devops]</h3>
+          <ul class="chips"><li class="strong">Docker</li><li class="strong">GCP / GKE</li><li>Cloud Build</li><li>Argo CD</li><li>GitHub Actions</li><li>Sentry</li><li>Prometheus</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>[ia_y_llms]</h3>
+          <ul class="chips"><li class="strong">Claude Code</li><li>LLMs en GCP</li><li>Function calling</li><li>Cursor</li><li>Copilot</li><li>Agent skills</li><li>SDD</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>[testing_y_prácticas]</h3>
+          <ul class="chips"><li class="strong">TDD</li><li class="strong">Code review</li><li>pytest</li><li>Jest</li><li>Cypress</li><li>Vitest</li><li>ADRs</li></ul>
+        </div>
+      </div>
+      <p class="learning-line"><span class="t-prompt">#</span> aprendiendo ahora: FastAPI a fondo, Node.js y el event loop, Express + zod.</p>
+      <p class="legend"><span class="chip-sample strong"></span> uso diario y profesional <span class="chip-sample"></span> experiencia práctica</p>
+    </section>
+
+    <!-- ============ FORMACIÓN ============ -->
+    <section class="section container" id="formacion">
+      <h2 class="section-title"><span class="file">06</span> formación<span class="ext">.txt</span></h2>
+      <ul class="edu-list">
+        <li><span class="edu-title">Licenciatura en Publicidad</span><span class="edu-meta">UCES · 2007 — 2012</span></li>
+        <li><span class="edu-title">.NET Developer, Programación</span><span class="edu-meta">EducacionIT · 2019 — 2020</span></li>
+        <li><span class="edu-title">Python, Django, Flask y Tkinter</span><span class="edu-meta">Udemy</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section container contact" id="contacto">
+      <h2 class="section-title"><span class="file">07</span> contacto<span class="ext">.sh</span></h2>
+      <div class="contact-box">
+        <p class="contact-lead">¿Tenés una búsqueda abierta o querés charlar de un proyecto? Escribime.</p>
+        <div class="contact-cmd">
+          <code><span class="t-prompt">$</span> mail <span id="contact-email">santiago_luism@hotmail.com</span></code>
+          <button class="copy-btn" type="button" data-copy="#contact-email" aria-label="Copiar email">copiar</button>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:santiago_luism@hotmail.com">Enviar email</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/santiago-miro" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/santi-st" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year">2026</span> Santiago Miró</p>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

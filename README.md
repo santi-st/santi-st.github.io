@@ -5,7 +5,8 @@ Sitio estático (HTML + CSS + JS, sin build ni dependencias) pensado para GitHub
 ## Estructura
 
 ```
-index.html              # toda la página (una sola, con anclas)
+index.html              # página en inglés (idioma por defecto)
+es/index.html           # página en español (mismo contenido, assets con ../)
 assets/css/styles.css   # tokens de diseño (oscuro/claro) y layout responsive
 assets/js/main.js       # tema, menú mobile, link activo, terminal animada, copiar email
 assets/img/             # favicon, placeholder de foto, imagen para redes (OG)

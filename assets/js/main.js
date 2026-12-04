@@ -6,6 +6,13 @@
   const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Textos de la UI según el idioma de la página (<html lang>).
+  const UI = {
+    en: { open: 'Open menu', close: 'Close menu', copy: 'copy', copied: 'copied ✓', failed: 'failed' },
+    es: { open: 'Abrir menú', close: 'Cerrar menú', copy: 'copiar', copied: 'copiado ✓', failed: 'no se pudo' },
+  };
+  const t = UI[root.lang] || UI.en;
+
   // ---- Año del footer ----
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
@@ -26,7 +33,7 @@
   if (navToggle && navMenu) {
     const setOpen = (open) => {
       navToggle.setAttribute('aria-expanded', String(open));
-      navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      navToggle.setAttribute('aria-label', open ? t.close : t.open);
       navMenu.classList.toggle('open', open);
     };
     navToggle.addEventListener('click', () => setOpen(navMenu.classList.contains('open') === false));
@@ -65,11 +72,11 @@
       if (!target) return;
       try {
         await navigator.clipboard.writeText(target.textContent.trim());
-        btn.textContent = 'copiado ✓';
+        btn.textContent = t.copied;
       } catch (e) {
-        btn.textContent = 'no se pudo';
+        btn.textContent = t.failed;
       }
-      setTimeout(() => { btn.textContent = 'copiar'; }, 1800);
+      setTimeout(() => { btn.textContent = t.copy; }, 1800);
     });
   });
 
